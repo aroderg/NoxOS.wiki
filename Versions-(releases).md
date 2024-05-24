@@ -12,7 +12,7 @@
 - Fixed a bug where opening menus did not disable other menus (not caused by a button press in the active window) to be opened
 
 # **v0.2**
-**v0.2** is the third and the latest NoxOS release, it also has been the biggest update so far. The changes were:
+**v0.2** is the third NoxOS release, it also has been the biggest update so far. The changes were:
 - Added save files, allowing you to save your progress
 - Added NoxUI 09.II (new icons, increased level limit are all exclusive to this OS)
 - Added Boot menu, using which you can access both NoxUI 09.I and 09.II
@@ -21,3 +21,10 @@
 - Opening About System menu causes the Start menu to close
 - Amount of TES (The Error Screens) now is tracked by the Statistics screen
 - OS loading stops any menus from being opened
+
+## **v0.2.1**
+**v0.2.1** is the fourth release of NoxOS. It made the level increase animation better, bringing a box and the OS name there as well. The possibility of pausing the game mid-level has also been added in this version. The more detailed changelog can be seen here:
+- Added the pause key (only Q for now), allowing you to pause the game in level
+- The progress bar will now "show" that a segment is collected by spawning a text which says "+5%", indicating that this segment was worth 5%
+- A small scoring rebalance: OS bonus awards 300 points on NoxUI 09.I or 600 points on NoxUI 09.II (from 200 and 400), the Perfectionist bonus awards 1200 points (from 800), and Reversed Perfectionist awards 1800 (from 1600)
+- The level increasing animation doesn't appear in NoxUI 09.II (because it's the last OS for now) and when you're on level 20+ in NoxUI 09.I (you've already unlocked the next OS)
