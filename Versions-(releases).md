@@ -23,7 +23,7 @@
 - OS loading stops any menus from being opened
 
 ## **v0.2.1**
-**[v0.2.1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2.1)** is the fourth release of NoxOS. It made the level increase animation better, bringing a box and the OS name there as well. The possibility of pausing the game mid-level has also been added in this version. The more detailed changelog can be seen here:
+**[v0.2.1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2.1)** is the fourth release of NoxOS, released on May 24th, 2024. It made the level increase animation better, bringing a box and the OS name there as well. The possibility of pausing the game mid-level has also been added in this version. The more detailed changelog can be seen here:
 - Added the pause key (only Q for now), allowing you to pause the game in level
 - The progress bar will now "show" that a segment is collected by spawning a text which says "+5%", indicating that this segment was worth 5%
 - A small scoring rebalance: OS bonus awards 300 points on NoxUI 09.I or 600 points on NoxUI 09.II (from 200 and 400), the Perfectionist bonus awards 1200 points (from 800), and Reversed Perfectionist awards 1800 (from 1600)
