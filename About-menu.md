@@ -12,8 +12,8 @@ The miscellaneous info includes:
 - Screen-to-body ratio (approximate percentage)
 
 This menu also has the "Statistics" button. Upon clicking it, the Statistics screen appears. It contains:
-- Level
-- Points
-- Total segments
-- Blue and yellow segments
-- [[TES|TES]]
+- Current [[level|Levels]] in this OS
+- Current amount of points
+- Total amount of segments you've collected
+- Blue and yellow segments collected
+- [[TES|TES]] amount
