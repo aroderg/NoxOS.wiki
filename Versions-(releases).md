@@ -30,7 +30,7 @@
 - The level increasing animation doesn't appear in NoxUI 09.II (because it's the last OS for now) and when you're on level 20+ in NoxUI 09.I (you've already unlocked the next OS)
 
 ## **v0.2.2**
-**[v0.2.2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2.2)** is a release that was released on 26 May, 2024. It added more improvements to the pause and quit level feature. v0.2.2 changed:
+**[v0.2.2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2.2)** is a minor update that was released on 26 May, 2024. It added more improvements to the pause and quit level feature. v0.2.2 changed:
 - The segment, notification and notification flash timings, increasing segment speed and decreasing the time between notifications and until a segment becomes active
 - The quit key was added (Escape), which allows you to quit the level without having to beat it
 - If NoxOS is paused while in-level, a text saying "PAUSED" shows up in the level window (at the top).
