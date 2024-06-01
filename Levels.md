@@ -3,7 +3,7 @@ In **NoxOS**, Levels are the only way a player can get points or progress toward
 
   <summary>Timings before v0.2.2</summary>
 
-  | Segment speed (px/s) | Before notification and segment | Between notifications |
+  | Segment speed (px/s) | Between notification and segment | Between notifications |
   | -------- | -------- | -------- |
   | 160 | 2000 | 4000 |
   
@@ -12,7 +12,7 @@ In **NoxOS**, Levels are the only way a player can get points or progress toward
 
   <summary>Timings after v0.2.2</summary>
 
-  | Level | Segment speed (px/s) | Before notification and segment | Between notifications |
+  | Level | Segment speed (px/s) | Between notification and segment | Between notifications |
   | -------- | -------- | -------- | -------- |
   | 1 | 160 | 2000 | 4000 |
   | 2 | 172 | 1960 | 3940 |
