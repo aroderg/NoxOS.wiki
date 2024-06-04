@@ -7,7 +7,7 @@
 
 ## **v0.3-alpha2**
 **[v0.3-alpha2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-alpha2)** is the second prerelease of v0.3 and was out on 29th of May 2024. It added enemies, which will try to make the game harder. More detailed changelog:
-- Eaters added. They have a 6% chance to spawn every second, move towards random (targeted) segment, can eat 1 to 3 segments before collapsing. Upon collapsing, 5 red segments get shot in random direction
+- Added [[Eaters|Eater]]. They have a 6% chance to spawn every second, move towards random (targeted) segment, can eat 1 to 3 segments before collapsing. Upon collapsing, 5 red segments get shot in random direction
 - Changed the "Replay" button in [[TES|TES]] to be labeled "Play again", (only in NoxUI 10.I)
 
 ## **v0.3-alpha3**
