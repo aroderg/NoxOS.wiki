@@ -12,5 +12,6 @@ Below the computer a button with the text "Replay" is placed. Clicking on it wil
 
 | Version | Description |
 | -------- | -------- |
-| v0.2 | Changed the main error text |
-| v0.3-alpha2 | Changed the NoxUI 10.I TES's button to say "Play again" |
+| v0.1 | TES is added. |
+| v0.2 | The main error text are changed. |
+| v0.3-alpha2 | NoxUI 10.I TES's button is changed. |
