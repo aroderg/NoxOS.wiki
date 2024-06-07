@@ -17,3 +17,7 @@ This menu also has the "Statistics" button. Upon clicking it, the Statistics scr
 - Total amount of segments you've collected
 - Blue and yellow segments collected
 - [[TES|TES]] amount
+
+## **Trivia:**
+- The frame color of NoxUI 09.II system (Nox Aero 9) is different in the device preview image than the desktop.
+- Each computer displays a unique gradient for each OS.
