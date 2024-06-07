@@ -34,3 +34,6 @@
 - The segment, notification and notification flash timings, increasing segment speed and decreasing the time between notifications and until a segment becomes active
 - The quit key was added (Escape), which allows you to quit the level without having to beat it
 - If NoxOS is paused while in-level, a text saying "PAUSED" shows up in the level window (at the top).
+
+## **Trivia:**
+- There is no source code for v0.1 due to an unknown reason.
