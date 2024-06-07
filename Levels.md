@@ -54,9 +54,6 @@ After the level, you can get score from at least 1 of 4 scoring bonuses, those b
 3. **"Perfectionist":** If the progress bar is entirely filled with blue segments, additional 1200 points would be awarded (independent of anything else).
 4. **"Reversed perfectionist":** Same as above, except this bonus is awarded for yellow instead of blue segments (and awards 1800 points).
 
-## **Trivia:**
-- There is no source code for v0.1 due to an unknown reason.
-
 ## **Changelog:**
 
 | Version | Description |
