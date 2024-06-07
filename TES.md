@@ -8,7 +8,7 @@ Translating this text from Base64 will provide you with a new text:
 
 Below the computer a button with the text "Replay" is placed. Clicking on it will return the player to the main game and reset all their segment progress. On NoxUI 10.I and above, the button is named "Play again".
 
-# **Changelog:**
+## **Changelog:**
 
 | Version | Description |
 | -------- | -------- |
