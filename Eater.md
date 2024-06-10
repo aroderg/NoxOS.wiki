@@ -18,3 +18,4 @@ An Eater, upon having its capacity ran out, will instantly collapse. When it col
 | -------- | -------- |
 | v0.3-alpha2 | Eaters are added. |
 | v0.3-alpha3 | Eaters are given a cap of 3. |
+| v0.3-beta1 | Eaters' speed are affected by the gamemode. |
