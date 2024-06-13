@@ -8,6 +8,9 @@ Translating this text from Base64 will provide you with a new text:
 
 Below the computer a button with the text "Replay" is placed. Clicking on it will return the player to the main game and reset all their segment progress. On NoxUI 10.I and above, the button is named "Play again".
 
+## **Trivia:**
+- The NoxUI 10.II TES is designed for a 16:9 aspect ratio unlike the earlier version, which has a 4:3 aspect ratio.
+
 ## **Changelog:**
 
 | Version | Description |
