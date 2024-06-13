@@ -18,7 +18,7 @@
 - A maximum amount of Eaters at once in a level (3). If a game attempts to spawn an Eater once the cap is reached, the game will fail
 
 ## **v0.3-beta1**
-**[v0.3-beta1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-beta1)** was released on 10th of June, 2024. It was the biggest ever prerelease to come out so far:
+**[v0.3-beta1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-beta1)** was released on 10th of June, 2024.
 - Added 2 new gamemodes: Notify Hard and Notify Intense, with more difficult timings
 - Added another, fourth OS: NoxUI 10.II. Some effects get added to the gameplay, and it's possible to play in any of the three gamemodes via a gamemode choose window. Regular windows also got slight overhaul
 - [[Effects|Effects]] added. There are a total of three effects on NoxUI 10.II with them being: Invisibility, Teleportation and Keyboard Controls
@@ -27,3 +27,27 @@ It also fixed these bugs:
 - The score menus now can't be closed before the "Next" or "Close" button appears
 - Eaters now despawn upon exiting a level
 - When the restart option window is open, the About menu can't be opened now
+
+## **v0.3-beta2**
+**[v0.3-beta2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-beta2)** is the latest pre-release for v0.3. This version brought changes to a lot of things, including: effects, the boot menu, screen resolutions and even introduced a lot of bugfixes.
+Added:
+
+- Basic support of different screen resolutions
+- New boot menu that is available if NoxUI 10.II is unlocked
+
+Changes:
+
+- Effects now get cleared upon getting a TES or beginning the scoring queue
+- Notify Hard and Notify Intense now give multiplicative bonus to all other score bonuses
+- Effect durations:
+    - Invisible effect is now 12 seconds long (from 15)
+    - Teleportation effect is now 18 seconds long (from 15)
+    - Keyboard controls effect is now 10 seconds long (from 8)
+
+Bugfixes:
+
+- Fixed progress bar still being able to move using keyboard arrow keys while in pause when the Keyboard Controls effect is in progress
+- Fixed the scoring menu on NoxUI 10.II not having rounded corners
+- Fixed settings not restoring when re-opening the game
+- Fixed being able to have the settings menu open if activated using the pause menu even upon unpausing
+- Fixed being able to move progress bar outside of the screen when the Keyboard Controls effect is applied
