@@ -12,6 +12,9 @@ Eaters will try to "hunt down" any blue and yellow segments by moving to them in
 ### Collapsing
 An Eater, upon having its capacity ran out, will instantly collapse. When it collapses, 5 red segments fly out of it in random directions. The segments originated from a collapse move at a constant speed of 480 px/s.
 
+## **Trivia:**
+- It's possible for an Eater to catch a red segment because it doesn't matter what segment the Eater should collide with.
+
 ## **Changelog:**
 
 | Version | Description |
