@@ -29,7 +29,7 @@ It also fixed these bugs:
 - When the restart option window is open, the About menu can't be opened now
 
 ## **v0.3-beta2**
-**[v0.3-beta2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-beta2)** is the latest pre-release for v0.3. This version brought changes to a lot of things, including: effects, the boot menu, screen resolutions and even introduced a lot of bugfixes.
+**[v0.3-beta2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-beta2)** is the 5th pre-release of v0.3 that came out on 13th of July 2024. This version brought changes to a lot of things, including: effects, the boot menu, screen resolutions and even introduced a lot of bugfixes.
 Added:
 
 - Basic support of different screen resolutions
@@ -51,3 +51,23 @@ Bugfixes:
 - Fixed settings not restoring when re-opening the game
 - Fixed being able to have the settings menu open if activated using the pause menu even upon unpausing
 - Fixed being able to move progress bar outside of the screen when the Keyboard Controls effect is applied
+
+## **v0.3-rc1**
+**[v0.3-rc1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3-rc1)** is the first and the latest for now release candidate of v0.3. It was out on 19th of June 2024. Here is a full changelog:
+Added:
+
+- Unique restart and shutdown assets for NoxUI 10.I and NoxUI 10.II
+- Emblems
+    - A total of 4 unlockable at levels: 40, 80, 120 and 160
+    - Visible in boot menu near the system name
+- A Guide that you can get basic information from
+
+Changes:
+
+- Each OS has a unique boot time now
+
+Bugfixes:
+
+- Fixed the progress to the next OS not showing up in the scoring menu
+- Fixed NoxUI 09.II and NoxUI 10.I being swapped in the boot menu
+- Fixed the Progress Points bonus not showing up in the scoring menu
