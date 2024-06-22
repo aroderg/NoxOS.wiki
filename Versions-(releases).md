@@ -9,7 +9,7 @@
 ## **v0.1.1**
 **[v0.1.1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.1.1)** is the second (and last in the v0.1.x range) version of NoxOS, released on May 14th, 2024. It is a minor update, it made these changes:
 - The game shows a loading screen before the actual OS starts
-- Fixed a bug where opening menus did not disable other menus (not caused by a button press in the active window) to be opened
+- Fixed a bug where opening menus did not disallow other menus (not caused by a button press in the active window) to be opened
 
 # **v0.2**
 **[v0.2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2)** is the third NoxOS version (released on May 21st, 2024), it also has been the biggest update so far. The changes were:
