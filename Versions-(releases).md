@@ -12,7 +12,7 @@
 - Fixed a bug where opening menus did not disallow other menus (not caused by a button press in the active window) to be opened
 
 # **v0.2**
-**[v0.2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2)** is the third NoxOS version (released on May 21st, 2024), it also has been the biggest update so far. The changes were:
+**[v0.2](https://github.com/Another-Soul/NoxOS/releases/tag/v0.2)** is the third NoxOS version (released on May 21st, 2024). The changes were:
 - Added save files, allowing you to save your progress
 - Added NoxUI 09.II (new icons, increased level limit are all exclusive to this OS)
 - Added Boot menu, using which you can access both NoxUI 09.I and 09.II
@@ -35,5 +35,40 @@
 - The quit key was added (Escape), which allows you to quit the level without having to beat it
 - If NoxOS is paused while in-level, a text saying "PAUSED" shows up in the level window (at the top).
 
+# **v0.3**
+**[v0.3](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3)** is a major update released on 22nd of June 2024. It has been the biggest update to NoxOS so far. It brought these changes:
+
+**Added:**
+- NoxUI 10.I and NoxUI 10.II
+    - New assets
+    - Increased level limits
+    - A darkened version of the wallpaper is shown when NoxUI 10.I or NoxUI 10.II boots up.
+    - Eaters on NoxUI 10.I or NoxUI 10.II
+    - Effects (exclusive to NoxUI 10.II)
+- A start.sh file to allow NoxOS more easily run under Linux.
+- The game automatically converts any v0.2.x saves to the v0.3 format
+- Battery percentage indicator on taskbar (toggleable, NoxUI 10.I and NoxUI 10.II exclusive)
+- Settings saving between sessions
+- The advanced pause menu
+- 2 new gamemodes: Notify Hard and Notify Intense
+- Basic support of different screen resolutions
+- New boot menu if NoxUI 10.II is unlocked
+- Emblems
+    - A total of 4 unlockable at those levels: 40, 80, 120 and 160
+    - Visible in boot menu near the system name
+- A Guide that you can get basic information from
+
+**Changes:**
+
+- Each OS has a unique boot time now
+
+**Bugfixes:**
+
+- The score menus now can't be closed before the "Next" or "Close" button appears
+- Eaters now despawn upon exiting a level
+- When the restart option window is open, the About menu can't be opened now
+- Fixed settings not restoring when re-opening the game
+
 ## **Trivia:**
 - There is no source code for v0.1 due to an unknown reason.
+- v0.3 is the first version to introduce more than one new OS.
