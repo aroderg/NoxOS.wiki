@@ -1,6 +1,3 @@
-### **<p align="center"><u>⚠️The feature described in this page is not yet in any current release.</u>**
-<p align="center">The page or information can quickly change due to the active development.
-
 Eaters are the first type of enemy added to NoxOS. If there are any yellow or blue segments on the screen, Eaters will target a random one and move to it. The Eaters' speed directly depends on the level the player is in, the formula is 240 + 19x, up to a maximum of 525 px/s on Level 16, thus making them faster than any segments by more than 50%.
 
 ### Spawning
