@@ -44,12 +44,12 @@ In **NoxOS**, Levels are the only way a player can get points or progress toward
 </details>
 
 The levels also feature 3 types of segments.
-1. **Blue:** Add 5% to the progress bar percentage. Besides that, blue segments also award ((level * 1000) / 20).
+1. **Blue:** Add 5% to the progress bar percentage. Besides that, blue segments also award ((level * 1000) / 20) score upon completing the level.
 2. **Yellow:** Same as blue, except they don't add any points.
 3. **Red**: Catching it causes the game to freeze for 1.5 seconds before [[TES|TES]] pops up on the screen.
 
-After the level, you can get score from at least 1 of 4 scoring bonuses, those being:
-1. **"Progress points":** Can go up to maximum of (1000 * level), but depends on blue segment amount. Every blue segment present in the progress bar as of completing a level gives 5% of that amount of points.
+After the level, you can get score from bonuses. There are a total of 5 scoring bonuses, those being:
+1. **"Progress points":** Can go up to maximum of (1000 * level), depends on blue segment amount. Every blue segment present in the progress bar as of completing a level gives 5% of that amount of points.
 2. **"Current system":** A bonus that entirely depends on the OS the level was beaten in. 300 points in NoxUI 09.I and 600 points in NoxUI 09.II.
 3. **"Perfectionist":** If the progress bar is entirely filled with blue segments, additional 1200 points would be awarded (independent of anything else).
 4. **"Reversed perfectionist":** Same as above, except this bonus is awarded for yellow instead of blue segments (and awards 1800 points).
