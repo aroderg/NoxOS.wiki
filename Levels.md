@@ -1,4 +1,4 @@
-In **NoxOS**, Levels are the only way a player can get points or progress towards unlocking new operating systems. The only way of accessing the levels is via the Start menu, by pressing the "Load game" button. So far there are three gamemodes ("**Notify**", "**Notify Hard**", "**Notify Intense**") where circles called "**Notifications**" appear and flash for a bit before spawning a segment directed to the same rotation as the arrow. Before v0.2.2, the timings for speed, notification flash and between notifications were static. v0.2.2 introduced changed (and harder) timings that depend on the level and max out at level 26.
+In **NoxOS**, Levels are the only way a player can get points or progress towards unlocking new operating systems. The only way of accessing the levels is via the Start menu, by pressing the "Load game" button. So far there are three gamemodes ("**Notify**", "**Notify Hard**", "**Notify Intense**") where circles called "**Notifications**" appear and flash for a bit before spawning a segment directed to the same rotation as the arrow. Before v0.2.2, the timings for speed, notification flash and between notifications were static. v0.2.2 introduced changed (and harder) timings that depend on the level and max out at level 26. In Notify Hard, there is a 8% chance for two notifications spawning at the same time. In Notify Intense, there is a 12.25% chance to spawn two, and 5.25% to spawn three notifications at the same time.
 <details>
 
   <summary>Timings before v0.2.2</summary>
@@ -63,3 +63,4 @@ After the level, you can get score from bonuses. There are a total of 5 scoring 
 | v0.2.2 | Level timings changed and depend on level. |
 | v0.3-beta1 | Two new gamemodes introduced: Notify Hard and Notify Intense. |
 | v0.3-beta2 | Added multiplicative scoring bonuses based on the gamemode. |
+| v0.3.1 | If the gamemode is Notify Hard or Notify Intense, two or three segments can spawn. |
