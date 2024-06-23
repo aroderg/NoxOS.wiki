@@ -69,6 +69,12 @@
 - When the restart option window is open, the About menu can't be opened now
 - Fixed settings not restoring when re-opening the game
 
+## v0.3.1
+**[v0.3.1](https://github.com/Another-Soul/NoxOS/releases/tag/v0.3.1)** is a minor update released on June 23rd 2024. It has been the smallest NoxOS update so far.
+
+**Changed:**
+- On Notify Hard and Notify Intense, two or three segments can spawn at the same time
+
 ## **Trivia:**
 - There is no source code for v0.1 due to an unknown reason.
 - v0.3 is the first version to introduce more than one new OS.
